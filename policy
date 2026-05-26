@@ -1,0 +1,46 @@
+# Privacy Policy
+**Last updated: May 27, 2026**
+## 1. Introduction
+This Privacy Policy describes how SomDevOps ("we", "us", or "our") collects, uses, and protects your personal data when you use the Safar mobile application (the "App").
+**Owner:** SomDevOps (somdevops.net)  
+**Contact:** info@somdevops.net
+By using Safar, you agree to the collection and use of information in accordance with this policy.
+## 2. Information We Collect
+### 2.1 Personal Information
+- **Account Data:** username, phone number, and password (hashed)
+- **Booking Data:** passenger name, phone number, trip selections, seat numbers, and payment status
+### 2.2 Automatically Collected Data
+- Device model, OS version, and app version (for troubleshooting)
+- Usage analytics (screens visited, features used) to improve the app
+## 3. How We Use Your Information
+- To create and manage your account
+- To process and confirm your bus ticket bookings
+- To display your booking history and saved tickets
+- To communicate with you about your bookings (via WhatsApp sharing)
+- To improve and troubleshoot the app
+## 4. Data Sharing
+We **do not sell** your personal data. We may share data only:
+- With bus operators as necessary to fulfill your booking
+- If required by law or to protect our legal rights
+- With your explicit consent
+## 5. Data Storage & Security
+- Your data is stored securely on our servers (PythonAnywhere)
+- Passwords are hashed and never stored in plain text
+- Communications with our servers are encrypted via HTTPS
+- JWT tokens are used for secure authentication
+## 6. Data Retention
+We retain your account data and booking history as long as your account is active. You may request deletion of your account and associated data by contacting us.
+## 7. Your Rights
+You have the right to:
+- **Access** your personal data held by us
+- **Correct** inaccurate data
+- **Delete** your account and associated data
+- **Withdraw consent** at any time
+To exercise these rights, contact us at **info@somdevops.net**
+## 8. Changes to This Policy
+We may update this Privacy Policy from time to time. You will be notified of any changes via the app or email.
+## 9. Contact
+For questions or concerns about this policy:
+**SomDevOps**  
+Email: info@somdevops.net  
+Web: https://somdevops.net
